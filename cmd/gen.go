@@ -23,8 +23,8 @@ var (
 // genCmd represents the gen command
 var genCmd = &cobra.Command{
 	Use:     "gen",
-	Short:   "Generate a single file using golang templates",
-	Long:    `Takes a json input and executes a go template for generate files`,
+	Short:   "Generate a file using a Go template and JSON data",
+	Long:    `Processes a JSON input to execute a Go template and generate the output file.`,
 	Example: "cgen gen --input-data='$(shell cat ./test_data/config.json)' --template-file ./test_data/config.tmpl --output-file ./test_data/output.file",
 	Run: func(cmd *cobra.Command, args []string) {
 		if inputData == "" {

@@ -24,7 +24,7 @@ var (
 // wgenCmd represents the wgen command
 var wgenCmd = &cobra.Command{
 	Use:   "wgen",
-	Short: "Generate a file using golang templates",
+	Short: "Generate files from templates in a specified directory",
 	Long:  `Generate a file using a template dir and a template name`,
 	Run: func(cmd *cobra.Command, args []string) {
 		if templateDir == "" {
